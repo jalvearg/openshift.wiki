@@ -76,3 +76,8 @@ En la interfaz de usuario web, ubique el secreto en el proyecto openshift-config
 En la página User **Management** → **Groups**, se muestran los grupos existentes y puede crear grupos nuevos.
 
 
+**Control de acceso basado en roles (RBAC)**
+<br>El control de acceso basado en roles (RBAC) es una técnica para administrar el acceso a los recursos de un sistema de cómputo. En Red Hat OpenShift, RBAC determina si un usuario puede realizar determinadas acciones en el clúster o proyecto. Puede elegir entre dos tipos de roles según el nivel de responsabilidad del usuario: clúster y local.
+
+
+
