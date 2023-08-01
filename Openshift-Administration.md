@@ -38,9 +38,10 @@ Vea y gestione diversos ajustes que son de interés para los administradores de 
 
 La consola web de OpenShift ejecuta pods en la openshift-console. El operador de clúster de console en el proyecto openshift-console-operator gestiona la consola web. Puede descubrir la URL de la consola con el comando oc whoami.
 
+```
 [user@host ~]$ oc whoami --show-console
 https://console-openshift-console.apps.cluster.example.com
-
+```
 
 <h2>Autenticación y autorización</h2>
 
