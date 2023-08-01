@@ -46,7 +46,7 @@ https://console-openshift-console.apps.cluster.example.com
 <h2>Autenticación y autorización</h2>
 
 **Proveedores de identidades**
-El servidor OAuth de OpenShift se puede configurar para que use muchos proveedores de identidades. A continuación, se presentan los proveedores de identidades más comunes:
+<br>El servidor OAuth de OpenShift se puede configurar para que use muchos proveedores de identidades. A continuación, se presentan los proveedores de identidades más comunes:
 
 **HTPasswd**
 Valida los nombres de usuario y las contraseñas con un secreto que almacena credenciales generadas mediante el comando htpasswd.
