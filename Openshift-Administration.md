@@ -1,7 +1,7 @@
 <h2>Consola Web</h2>
 
 
-La consola web de Red Hat OpenShift proporciona una interfaz de usuario gráfica para realizar tareas administrativas, de gestión y de solución de problemas. Soporta las perspectivas **Administrator** y **Developer**.
+<br> La consola web de Red Hat OpenShift proporciona una interfaz de usuario gráfica para realizar tareas administrativas, de gestión y de solución de problemas. Soporta las perspectivas **Administrator** y **Developer**.
 
 **Home**
 En la página Home → Overview, se proporciona una visión general rápida del clúster, que incluye métricas de estado, conteos de recursos y una lista de eventos de transmisión, como actualizaciones de máquinas o errores de pods.
