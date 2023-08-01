@@ -1,4 +1,4 @@
-**CONSOLA WEB**
+<h2>Consola Web</h2>
 
 
 La consola web de Red Hat OpenShift proporciona una interfaz de usuario gráfica para realizar tareas administrativas, de gestión y de solución de problemas. Soporta las perspectivas **Administrator** y **Developer**.
@@ -42,16 +42,7 @@ La consola web de OpenShift ejecuta pods en la openshift-console. El operador de
 https://console-openshift-console.apps.cluster.example.com
 
 
-
-
-
-
-
-
-
-
-**USUARIOS**
-
+<h2>Autenticación y autorización</h2>
 
 **Creación de usuarios y grupos**
 
