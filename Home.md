@@ -10,5 +10,5 @@
 
 * Consola web
 * Autenticación y autorización
-    * Roles
-    * Integración AD
+* Operadores de Kubernetes
+* Troubleshooting
