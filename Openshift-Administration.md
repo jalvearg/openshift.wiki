@@ -45,6 +45,26 @@ https://console-openshift-console.apps.cluster.example.com
 
 <h2>Autenticación y autorización</h2>
 
+**Proveedores de identidades**
+El servidor OAuth de OpenShift se puede configurar para que use muchos proveedores de identidades. A continuación, se presentan los proveedores de identidades más comunes:
+
+**HTPasswd**
+Valida los nombres de usuario y las contraseñas con un secreto que almacena credenciales generadas mediante el comando htpasswd.
+
+**Keystone**
+Permite la autenticación compartida con un servidor de OpenStack Keystone v3.
+
+**LDAP**
+Configura el proveedor de identidades LDAP para validar los nombres de usuario y las contraseñas en un servidor de LDAPv3 mediante una autenticación de enlace simple.
+
+**GitHub o GitHub Enterprise**
+Configura un proveedor de identidad GitHub para validar los nombres de usuario y las contraseñas contra GitHub o el servidor de autenticación GitHub Enterprise OAuth.
+
+**OpenID Connect**
+Se integra con el proveedor de identidades OpenID Connect mediante un flujo de códigos de autorización.
+
+
+
 **Creación de usuarios y grupos**
 
 En la página User **Management** → **Users**, se muestran usuarios que han iniciado sesión previamente en OpenShift. OpenShift ofrece soporte para varios proveedores de identidades (IdP), incluidos HTPasswd, LDAP y OpenID Connect.
