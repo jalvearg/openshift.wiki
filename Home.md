@@ -1,7 +1,7 @@
 <h1><p align="center">
 <br>Workshop elaborado para el cliente Dirección del Trabajo - DT
-##AGREGAR LOGO BLUE
-<p align="center"><img src="" alt="IDM logo">
+
+<p align="center"><img src="">
 <br>
 </p>
 </h1>
