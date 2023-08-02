@@ -63,7 +63,7 @@ https://console-openshift-console.apps.cluster.example.com
 **OpenID Connect**
 <br>Se integra con el proveedor de identidades OpenID Connect mediante un flujo de códigos de autorización.
 
-**LDAP**
+<h3>LDAP</h3>
 <br> ##AGREGAR COMO CONFIGURAR LDAP Y LDAPS
 
 
