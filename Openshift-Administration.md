@@ -4,34 +4,34 @@
 <br> La consola web de Red Hat OpenShift proporciona una interfaz de usuario gráfica para realizar tareas administrativas, de gestión y de solución de problemas. Soporta las perspectivas **Administrator** y **Developer**.
 
 **Home**
-En la página Home → Overview, se proporciona una visión general rápida del clúster, que incluye métricas de estado, conteos de recursos y una lista de eventos de transmisión, como actualizaciones de máquinas o errores de pods.
+<br>En la página **Home** → **Overview**, se proporciona una visión general rápida del clúster, que incluye métricas de estado, conteos de recursos y una lista de eventos de transmisión, como actualizaciones de máquinas o errores de pods.
 
 Puede navegar a la página **Home** → **Search** para buscar o crear recursos de cualquier tipo. La búsqueda también es un punto de partida útil para navegar por los recursos que no tienen navegación dedicada en el menú.
 
 En la página **Home** → **Events**, se muestra una secuencia de eventos que se pueden filtrar y que se producen en el clúster y es un buen punto de partida para la solución de problemas.
 
 **Operadores**
-Explore, instale y gestione operadores.
+<br>Explore, instale y gestione operadores.
 
 **Workloads, Networking y Storage**
-Gestione recursos comunes como implementaciones, servicios y volúmenes persistentes.
+<br>Gestione recursos comunes como implementaciones, servicios y volúmenes persistentes.
 
 ####REVISAR DE AQUI ABAJO
 
 **Pipelines**
-Gestione opciones de configuración de compilación, compilaciones y flujos de imágenes.
+<br>Gestione opciones de configuración de compilación, compilaciones y flujos de imágenes.
 
 **Observe**
-Vea alertas y realice consultas ad-hoc de Prometheus.
+<br>Vea alertas y realice consultas ad-hoc de Prometheus.
 
 **Compute**
-Vea y gestione recursos de cómputo como nodos, máquinas y recursos de escalamiento automático de máquinas.
+<br>Vea y gestione recursos de cómputo como nodos, máquinas y recursos de escalamiento automático de máquinas.
 
 **Administración de usuarios**
-Vea y gestione usuarios, grupos, cuentas de servicio, roles y enlaces de roles.
+<br>Vea y gestione usuarios, grupos, cuentas de servicio, roles y enlaces de roles.
 
 **Administration**
-Vea y gestione diversos ajustes que son de interés para los administradores de clústeres, como actualizaciones de clústeres, operadores de clústeres, definiciones de recursos personalizados y cuotas de recursos.
+<br>Vea y gestione diversos ajustes que son de interés para los administradores de clústeres, como actualizaciones de clústeres, operadores de clústeres, definiciones de recursos personalizados y cuotas de recursos.
 
 
 **Acceso a la consola web de OpenShift**
@@ -49,19 +49,22 @@ https://console-openshift-console.apps.cluster.example.com
 <br>El servidor OAuth de OpenShift se puede configurar para que use muchos proveedores de identidades. A continuación, se presentan los proveedores de identidades más comunes:
 
 **HTPasswd**
-Valida los nombres de usuario y las contraseñas con un secreto que almacena credenciales generadas mediante el comando htpasswd.
+<br>Valida los nombres de usuario y las contraseñas con un secreto que almacena credenciales generadas mediante el comando htpasswd.
 
 **Keystone**
-Permite la autenticación compartida con un servidor de OpenStack Keystone v3.
+<br>Permite la autenticación compartida con un servidor de OpenStack Keystone v3.
 
 **LDAP**
-Configura el proveedor de identidades LDAP para validar los nombres de usuario y las contraseñas en un servidor de LDAPv3 mediante una autenticación de enlace simple.
+<br>Configura el proveedor de identidades LDAP para validar los nombres de usuario y las contraseñas en un servidor de LDAPv3 mediante una autenticación de enlace simple.
 
 **GitHub o GitHub Enterprise**
-Configura un proveedor de identidad GitHub para validar los nombres de usuario y las contraseñas contra GitHub o el servidor de autenticación GitHub Enterprise OAuth.
+<br>Configura un proveedor de identidad GitHub para validar los nombres de usuario y las contraseñas contra GitHub o el servidor de autenticación GitHub Enterprise OAuth.
 
 **OpenID Connect**
-Se integra con el proveedor de identidades OpenID Connect mediante un flujo de códigos de autorización.
+<br>Se integra con el proveedor de identidades OpenID Connect mediante un flujo de códigos de autorización.
+
+**LDAP**
+<br> ##AGREGAR COMO CONFIGURAR LDAP Y LDAPS
 
 
 
