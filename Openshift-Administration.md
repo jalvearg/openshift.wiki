@@ -68,7 +68,7 @@ https://console-openshift-console.apps.cluster.example.com
 
 
 
-**Creación de usuarios y grupos**
+<h3>Creación de usuarios y grupos</h3>
 
 En la página User **Management** → **Users**, se muestran usuarios que han iniciado sesión previamente en OpenShift. OpenShift ofrece soporte para varios proveedores de identidades (IdP), incluidos HTPasswd, LDAP y OpenID Connect.
 
