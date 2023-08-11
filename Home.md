@@ -8,7 +8,9 @@
 
 **Contenidos:** El contenido de este curso es el siguiente:
 
+* Prerequisitos
 * Consola web
 * Autenticación y autorización
 * Operadores de Kubernetes
+* Actualizaciones de ocp4
 * Troubleshooting
